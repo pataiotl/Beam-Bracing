@@ -481,6 +481,7 @@ class MainWindow(QMainWindow):
         self.setStyleSheet(
             """
             QWidget {
+                font-family: "Minecraft", "Minecraftia", "Monocraft", "Press Start 2P", Consolas, monospace;
                 font-size: 13px;
             }
             QLabel#Header {
@@ -514,7 +515,7 @@ class MainWindow(QMainWindow):
                 border: 1px solid #c7ccd4;
                 border-radius: 6px;
                 padding: 10px;
-                font-family: Consolas, monospace;
+                font-family: "Minecraft", "Minecraftia", "Monocraft", "Press Start 2P", Consolas, monospace;
                 selection-background-color: #2f6fed;
                 selection-color: #ffffff;
             }
